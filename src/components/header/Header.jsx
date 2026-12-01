@@ -1,10 +1,14 @@
 import { NavLink } from 'react-router-dom';
 import './header.css'
+import logo from '../../assets/Logo.png'
 
 export default function Header() {
   return (
-    <header>
-      <nav>
+    <header className='container header-main'>
+      <div className='header-logo'>
+        <img src={logo} alt="logo" />
+      </div>
+      <nav className='header-nav'>
         <NavLink to={'/'}>
           <li>Home</li>
         </NavLink>
@@ -21,6 +25,7 @@ export default function Header() {
           <li>Help</li>
         </NavLink>
       </nav>
+      <button>Book A Meeting</button>
     </header>
   )
 }
