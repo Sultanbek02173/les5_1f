@@ -1,0 +1,16 @@
+.platform{
+    display: flex;
+    justify-content: space-between;
+    gap: 164px;
+}
+
+.platform div{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.platform h2{
+    font-size: 50px;
+    width: 50%;
+}

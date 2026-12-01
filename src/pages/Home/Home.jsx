@@ -3,9 +3,11 @@ import Platform from "./components/platform/Platform";
 
 export default function Home() {
   return (
-    <div>
-      <Banner />
-      <Platform />
-    </div>
+    <>
+      <div className="container">
+        <Banner />
+        <Platform />
+      </div>
+    </>
   )
 }

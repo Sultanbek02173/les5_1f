@@ -1,0 +1,6 @@
+.banner{
+    display: flex;
+    gap: 105px;
+    align-items: center;
+    margin-bottom: 146px;
+}
